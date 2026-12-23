@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>No! The other left!</title>
+<meta name="description" content="One of you drives and has no map. The other has the map and shouts. A rally game for you and an AI, or you and a friend, right in the browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="No! The other left!">
+<meta property="og:description" content="One of you drives and has no map. The other has the map and shouts. A rally game for you and an AI, or you and a friend, right in the browser.">
+<meta property="og:url" content="https://bengoesballistic-prog.github.io/the-other-left/">
+<link rel="canonical" href="https://bengoesballistic-prog.github.io/the-other-left/">
+<meta property="og:image" content="https://bengoesballistic-prog.github.io/the-other-left/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#14100a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2314100a' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23e8dbbc' d='M15 5 3 17l12 11v-7h15V12H15z'/%3E%3Cpath fill='%23cd3718' d='M13 7 4 16l9 9v-6h15v-6H13z'/%3E%3C/svg%3E">
+<link rel="preload" href="v-e00a2edc/assets/fonts/share-tech-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="v-e00a2edc/style.css">
+</head>
+<body>
+<main>
+<canvas id="view" aria-label="The view from your seat"></canvas>
+
+<!-- The sat-nav while it starts up. src/ui/ui.js builds the real one over it, looking exactly the same; this copy is
+     here so that there is something to read before a single script has arrived. -->
+<div id="ui" class="ui" data-screen="loading" data-place="side">
+  <div class="shade"></div>
+  <section class="unit" aria-label="Loading">
+    <i class="screw"></i><i class="screw"></i><i class="screw"></i><i class="screw"></i>
+    <div class="badge" aria-hidden="true"><b>SINISTRA</b><span>TR-2 TURN COMPUTER</span><i class="led"></i></div>
+    <div class="lcd">
+      <header class="lcd-bar"><h1>NO! THE OTHER LEFT!</h1><span class="note">ROM 1.02</span></header>
+      <div class="lcd-body">
+        <div class="page loading">
+          <div>
+            <p class="test"><span>SATELLITES</span><i></i><span>NONE</span></p>
+            <p class="test"><span>FRIENDS ONLINE</span><i></i><span>NONE</span></p>
+          </div>
+          <div>
+            <div class="now"><p>Waking up</p><b>0%</b></div>
+            <div class="track"></div>
+            <noscript><p>This is a game, and games need JavaScript.</p></noscript>
+          </div>
+        </div>
+      </div>
+      <i class="glass"></i>
+    </div>
+    <div class="pads" aria-hidden="true">
+      <div class="pad-slot"><span class="pad"></span><span class="tape">LEFT</span></div>
+      <div class="pad-slot"><span class="pad"></span><span class="tape">OTHER LEFT</span></div>
+      <div class="pad-slot"><span class="pad"></span></div>
+      <div class="pad-slot"><span class="pad"></span></div>
+      <i class="gap"></i>
+      <div class="pad-slot"><span class="pad">BACK</span></div>
+      <div class="pad-slot"><span class="pad">OK</span></div>
+    </div>
+  </section>
+  <p class="keyboard">You need a keyboard for this. Come back on a computer.</p>
+</div>
+</main>
+
+<script type="module" src="v-e00a2edc/src/main.js"></script>
+</body>
+</html>
