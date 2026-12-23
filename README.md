@@ -50,5 +50,5 @@ or supported by them, and nothing in here was taken from their game.
 Everything you see is painted by code in here. The voices are synthetic; engine, sounds and eurobeat are made by scripts. [three.js](https://threejs.org)
 is under the MIT licence, the fonts Knewave and Share Tech Mono are under the SIL Open Font Licence; the texts lie next to the files.
 
-To bring two players together, the game leaves a short, encrypted note at public meeting points (PeerJS, Nostr). There is no server of ours,
+To bring two players together, the game leaves a short, encrypted note at public meeting points (Nostr relays). There is no server of ours,
 no account, no tracking.

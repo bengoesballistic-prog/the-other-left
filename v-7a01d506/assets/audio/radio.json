@@ -1,0 +1,34 @@
+{
+  "title": "HEART OF A HATCHBACK",
+  "artist": "GINO SOTTOSTERZO",
+  "bpm": 156.25,
+  "loopStart": 1.92,
+  "loopEnd": 94.08,
+  "introStart": 0.288,
+  "sections": [
+    {
+      "name": "hook",
+      "start": 1.92
+    },
+    {
+      "name": "verse",
+      "start": 14.208
+    },
+    {
+      "name": "pre",
+      "start": 38.784
+    },
+    {
+      "name": "chorus",
+      "start": 51.072
+    },
+    {
+      "name": "riff",
+      "start": 75.648
+    },
+    {
+      "name": "break",
+      "start": 87.936
+    }
+  ]
+}
